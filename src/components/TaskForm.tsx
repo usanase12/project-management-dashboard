@@ -39,19 +39,19 @@ export const TaskForm: React.FC<TaskFormProps> = ({ editingTask, onClose }) => {
 
   return (
     <div className="fixed inset-0 bg-transparent backdrop-blur flex items-center justify-center p-4 z-50">
-      <div className="bg-white border-gray-800 rounded-lg p-6 w-full max-w-md max-h-[90vh] overflow-y-auto">
+      <div className="bg-white border-gray-600 rounded-lg p-6 w-full max-w-md max-h-[90vh] overflow-y-auto">
         <div className="flex justify-between items-center mb-4">
-          <h2 className="text-xl font-bold text-gray-800">
+          <h2 className="text-xl font-bold text-gray-600">
             {editingTask ? 'Edit Task' : 'Add New Task'}
           </h2>
-          <button onClick={onClose} className="text-gray-500 hover:text-gray-700">
+          <button onClick={onClose} className="text-gray-500 hover:text-gray-500">
             <X className="w-5 h-5" />
           </button>
         </div>
 
         <div className="space-y-4">
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">Task Name</label>
+            <label className="block text-sm font-medium text-gray-500 mb-1">Task Name</label>
             <input
               type="text"
               value={formData.taskName}
@@ -63,7 +63,7 @@ export const TaskForm: React.FC<TaskFormProps> = ({ editingTask, onClose }) => {
 
           <div className="grid grid-cols-2 gap-4">
             <div>
-              <label className="block text-sm font-medium text-gray-700 mb-1">Priority</label>
+              <label className="block text-sm font-medium text-gray-500 mb-1">Priority</label>
               <select
                 value={formData.priority}
                 onChange={(e) => setFormData({ ...formData, priority: e.target.value as 'Low' | 'Medium' | 'High' })}
@@ -125,7 +125,7 @@ export const TaskForm: React.FC<TaskFormProps> = ({ editingTask, onClose }) => {
           <div className="flex gap-2 pt-4">
             <button
               onClick={handleSubmit}
-              className="flex-1 bg-blue-600 text-white py-2 px-4 rounded-md hover:bg-blue-700 transition-colors"
+              className="flex-1 bg-green-600 text-white py-2 px-4 rounded-md hover:bg-blue-700 transition-colors"
             >
               {editingTask ? 'Update Task' : 'Add Task'}
             </button>

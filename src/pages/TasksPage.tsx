@@ -43,7 +43,7 @@ export const TasksPage: React.FC<TasksPageProps> = ({ onEditTask, onAddTask }) =
           if (filters.dueDate === 'Today' && dueDate.getTime() !== today.getTime()) return false;
           if (filters.dueDate === 'Upcoming' && dueDate <= today) return false;
         }
-      }
+      } 
 
       return true;
     });
@@ -55,13 +55,13 @@ export const TasksPage: React.FC<TasksPageProps> = ({ onEditTask, onAddTask }) =
     <div className="space-y-6">
       <div className="flex justify-between items-center">
         <div className="py-8">
-          <h1 className="text-3xl font-bold text-gray-900">Tasks</h1>
+          <h1 className="text-3xl font-bold text-orange-200">Team Tasks</h1>
           <p className="text-gray-600 mt-1">Manage all your team tasks</p>
         </div>
         <button
           onClick={onAddTask}
-          className="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors flex items-center gap-2"
-        >
+          className="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition-colors flex items-center gap-2"
+        >  
           <Plus className="w-5 h-5" />
           Add Task
         </button>
@@ -86,7 +86,7 @@ export const TasksPage: React.FC<TasksPageProps> = ({ onEditTask, onAddTask }) =
           <div className="text-center py-12">
             <Calendar className="w-12 h-12 mx-auto text-gray-400 mb-4" />
             <p className="text-gray-500 text-lg">No tasks found</p>
-            <p className="text-gray-400 text-sm">Try adjusting your filters or add a new task</p>
+            <p className="text-gray-400 text-sm"> try to filter or add a new task</p>
           </div>
         )}
       </div>
